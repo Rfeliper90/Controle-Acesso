@@ -1,0 +1,2 @@
+PC123=autorizado
+PC456=bloqueado
